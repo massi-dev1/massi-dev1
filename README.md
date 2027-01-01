@@ -25,7 +25,7 @@ I combine **technology, design, and strategy** to build products that perform â€
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/%20%20%20%20%20%20%20%20%20%20VIEW%20MY%20PORTFOLIO%20%20%20%20%20%20%20%20%20%20-0A0A0A?style=for-the-badge&logo=vercel&logoColor=F97316)](https://portfolio-mu-ivory-81.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/%20%20%20%20%20%20%20%20%20%20VIEW%20MY%20PORTFOLIO%20%20%20%20%20%20%20%20%20%20-0A0A0A?style=for-the-badge&logo=vercel&logoColor=F97316)](https://massi-dev.kayjex.com/)
 
 </div>
 
